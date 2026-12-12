@@ -1,5 +1,5 @@
 ---
-title: '動くだけで終らせないDocker入門:データ永続化からイメージ軽量化・公開まで'
+title: '動くだけで終らせないDocker入門!データ永続化からイメージ軽量化・公開まで'
 tags:
   - 'Docker'
 private: false
