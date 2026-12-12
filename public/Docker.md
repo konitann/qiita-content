@@ -1,5 +1,5 @@
 ---
-title: '動くだけで終わらせないDocker入門:Compose + Volumeで永続化からマルチステートビルド・Docker hub公開まで'
+title: 動くだけで終わらせないDocker入門:Compose + Volumeで永続化からマルチステートビルド・Docker hub公開まで
 tags:
   - 'Docker'
 private: false
@@ -9,4 +9,3 @@ organization_url_name: null
 slide: false
 ignorePublish: false
 ---
-
