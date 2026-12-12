@@ -1,4 +1,0 @@
-qiita-cli
-アクセストークン
-
-9fbb9dfd8c654a5b1c237ebad0940cf6dd66457f

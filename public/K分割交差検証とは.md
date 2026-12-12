@@ -1,15 +1,17 @@
 ---
-title: 機械学習のデータセットの扱い:K分割交差検証とは
+title: '機械学習のデータセットの扱い:K分割交差検証とは'
 tags:
-  - '機械学習'
-  - '初学者'
-  - '交差検証'
+  - 機械学習
+  - 初学者
+  - 交差検証
 private: false
-updated_at: ''
-id: null
+updated_at: '2025-07-19T00:44:23+09:00'
+id: ec92b7e83eaeb9379721
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 # 1. はじめに
 　機械学習でscikit-learnを使用しました。その際、サンプルコードにてK分割交差検証を使用していたので、その詳細を述べます。[ライブラリの解説](https://scikit-learn.org/stable/modules/cross_validation.html)の理解のために自分なりに解釈したものになります。
