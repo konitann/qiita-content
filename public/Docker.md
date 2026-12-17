@@ -91,7 +91,7 @@ dockerコマンドを用いてnginxコンテナを立ててみます。
 sudo docker run -p 8080:80 nginx
 ```
 以下のように、ホストPC内で`http://localhost:8080`で表示されます。
-![alt text](https://github.com/konitann/qiita-content/blob/main/public/show-nginx.png)
+![alt text](https://raw.githubusercontent.com/konitann/qiita-content/main/public/show-nginx.png)
 立ち上げたコンテナは`Ctrl + C`で終了できます。
 # 3.4 WordPressを構築する
 Wordpressはサイトを構築できるCMSと呼ばれるアプリケーションです。CMSとは、Contents Management SystemでHTMLやCSSなどを知らずにWEBサイトを構築し、公開できます。今回はWordpressにログインするためのidやpassword、サイト情報をDBに保存するためにMySQLのコンテナも作成します。
@@ -138,7 +138,7 @@ docker rm 600a6729432a
 再度3.4.1のMysqlの構築をして、8081にアクセスしても、初期設定を求められます。コンテナの削除でデータが消えてしまうためです。
 ### 3.5.2 Volumeを用いたデータの永続化
 先ほど作成したディレクトリをVolumeとして共有するオプションは`-v`です。相対パスでなく、絶対パスを使用します。カレントディレクトリに`wordpress/db`と`wordpress/app`のディレクトリを作成します。このディレクトリをコンテナに共有します。
-![alt text](https://github.com/konitann/qiita-content/blob/main/public/docker-wordpress.jpeg)
+![alt text](https://raw.githubusercontent.com/konitann/qiita-content/main/public/docker-wordpress.jpeg)
 MySQLの構築
 ```bash
 sudo docker run -d --name mysql --network wp-net \
@@ -257,7 +257,7 @@ mysql> SHOW DATABASES;
 今回は自分でイメージを作成します。これを用いて開発環境を作ります。
 ## 3.7.1 DockerfileでNginxを作成
 自分でNginx WEBサーバのイメージを作成します。以下のようになります。
-![alt text](dhttps://github.com/konitann/qiita-content/blob/main/public/dockerfile-nginx.jpeg)
+![alt text](https://raw.githubusercontent.com/konitann/qiita-content/main/public/dockerfile-nginx.jpeg)
 イメージのもとになるDockerfileを作ります。
 ```bash
 # ベースとなるイメージを指定します
@@ -339,7 +339,7 @@ if __name__ == "__main__":
 
 ```
 以下を目指します。
-![alt text](https://github.com/konitann/qiita-content/blob/main/public/dockerfile-flask.jpeg)
+![alt text](https://raw.githubusercontent.com/konitann/qiita-content/main/public/dockerfile-flask.jpeg)
 ### 3.7.2.1 Dockerfileの作成(Python)
 ```bash
 # OS(bullseys)などベースとなるイメージの指定
