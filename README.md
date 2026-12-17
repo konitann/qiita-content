@@ -19,3 +19,7 @@ npx qiita preview
 ```
 起動後、`http://localhost:8888`にアクセス
 ### 5.push
+/Qiitaから
+```bash
+npx qiita publish <.md抜きのファイル名>
+```
